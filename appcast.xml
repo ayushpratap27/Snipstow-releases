@@ -6,6 +6,15 @@
     <description>Updates for Snipstow</description>
     <language>en</language>
     <item>
+      <title>Snipstow 1.1.3</title>
+      <pubDate>Tue, 01 Dec 2026 10:38:44 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The menu-bar icon no longer pops up a stray Snipstow label.</p>]]></description>
+      <enclosure url="https://github.com/ayushpratap27/Snipstow-releases/releases/download/v1.1.3/Snipstow-1.1.3.zip" sparkle:edSignature="zH/Qg3/4k+tBIOS8X2xyxX/ZPNJSFvNaRoAXhWi6CGQYJb02PtdJK2PrFa8/l2iZXCPS/wc+YNIXoQFRIcMnCg==" length="2632112" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Snipstow 1.1.2</title>
       <pubDate>Sun, 15 Nov 2026 11:01:35 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
